@@ -1,0 +1,25 @@
+SSH in to you PI and Build SatPI as described.
+
+* `git clone git://github.com/Barracuda09/satpi.git`
+* `cd satpi/`
+* `make`
+
+Check of the dvb adapters are correctly loaded with,
+* `ls /dev/dev`
+and get,
+`adapter0`
+else check you `dmesg`, of any issues
+
+Run SatPI (as root)
+* `sudo ./satpi`
+
+Go to the webpage of SatPI, and check if it is running.
+* http://ip.of.your.box:8875/
+
+After a some time, tvheadend (from v3.9) webpage will get some thing like this. (but with "SatPI server ip.of.your.box" as name)
+![](https://tvheadend.org/attachments/download/2625/sat--ip.png)
+
+* Create a 'dvb-t network' in 'Configuration->DVB Input->Networks'
+* Assign the network to the adapter in 'Configuration->DVB Input->TV adapter', Networks
+* Select a free port (on the tvheadend server) in 'UDP RTP Port Number (2 ports):' , for instance 4000
+* If you have a slow adapter increase  'Next tune delay in ms (0-2000):'
