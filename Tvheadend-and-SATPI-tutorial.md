@@ -23,3 +23,5 @@ After a some time, tvheadend (from v3.9) webpage will get some thing like this. 
 * Assign the network to the adapter in 'Configuration->DVB Input->TV adapter', Networks
 * Select a free port (on the tvheadend server) in 'UDP RTP Port Number (2 ports):' , for instance 4000
 * If you have a slow adapter increase  'Next tune delay in ms (0-2000):'
+* 'Force scan' in 'Configuration->DVB Input->Networks' and check status and log of tvheadend
+* If scan was successful, Map channels in 'Configuration->DVB Input->sServices'
