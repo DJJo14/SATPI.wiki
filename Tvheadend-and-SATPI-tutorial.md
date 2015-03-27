@@ -16,7 +16,7 @@ Run SatPI (as root)
 Go to the webpage of SatPI, and check if it is running.
 * http://ip.of.your.box:8875/
 
-After a some time, tvheadend (from v3.9) webpage will get some thing like this. (but with "SatPI server ip.of.your.box" as name)
+After a some time, tvheadend (from v3.9) webpage will get some thing like this. (but with "SatPI server ip.of.your.box" as name). Restart Tvheadend for triggering the discovery process.
 ![](https://tvheadend.org/attachments/download/2625/sat--ip.png)
 
 * Create a 'dvb-t network' in 'Configuration->DVB Input->Networks'
