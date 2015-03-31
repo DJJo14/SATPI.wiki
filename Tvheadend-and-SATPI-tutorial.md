@@ -1,11 +1,11 @@
-SSH in to you PI and Build SatPI as described.
+SSH in to your PI and Build SatPI as described.
 
 * `git clone git://github.com/Barracuda09/satpi.git`
 * `cd satpi/`
 * `make`
 
-Check of the dvb adapters are correctly loaded with,
-* `ls /dev/dev`
+Check if the dvb adapters are correctly loaded with,
+* `ls /dev/dvb`
 and get,
 `adapter0`
 else check you `dmesg`, of any issues
