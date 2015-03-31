@@ -8,7 +8,7 @@ Check if the dvb adapters are correctly loaded with,
 * `ls /dev/dvb`
 and get,
 `adapter0`
-else check you `dmesg`, of any issues
+else check `dmesg`, to see if there are any issues reported.
 
 Run SatPI (as root)
 * `sudo ./satpi`
